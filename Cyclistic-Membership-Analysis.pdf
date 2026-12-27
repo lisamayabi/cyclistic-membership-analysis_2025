@@ -70,7 +70,7 @@ endobj
 endobj
 
 18 0 obj
-<</Type/Page/Annots[17 0 R]/Contents[39 0 R 41 0 R 42 0 R 43 0 R 44 0 R]/MediaBox[0 0 595 842]/Parent 29 0 R/Resources<</Font<</F1 2 0 R/F2 3 0 R/helv 40 0 R>>>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Annots[17 0 R 47 0 R 49 0 R]/Contents[39 0 R 41 0 R 42 0 R 43 0 R 44 0 R 46 0 R 48 0 R]/MediaBox[0 0 595 842]/Parent 29 0 R/Resources<</Font<</F1 2 0 R/F2 3 0 R/helv 40 0 R/hebo 45 0 R>>>>/Rotate 0/Trans<<>>>>
 endobj
 
 19 0 obj
@@ -275,8 +275,37 @@ LÄ£|3ìKΩ>…©ipC≤L≥èúBS]8¶ÌÍøˇ8”nÜ QNFTÒl¡àp(àl≈bè‘AõÄu'®”∏¢\B’iﬂSJOãøI 
 endstream
 endobj
 
+45 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
+endobj
+
+46 0 obj
+<</Length 114/Filter/FlateDecode>>
+stream
+x⁄}â;
+QÛ9Eü`ùô7ü]A3e21QVMDÙ˛Åè=Ä]IQM⁄	∏#P5LÇz—Í9_ﬂF›1öÊÇ¡D2,ªƒ≤ß˝ˇˇ˚¿yÌSx¶≤7ª)ß§˜¢Ko  mﬁ\Í@ª¢#˝ 5tΩ
+endstream
+endobj
+
+47 0 obj
+<</A<</S/URI/URI(https://github.com/lisamayabi/cyclistic-membership-analysis_2025/tree/main/SQL)>>/Rect[224 87 319.88 103]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+48 0 obj
+<</Length 121/Filter/FlateDecode>>
+stream
+x⁄}â1
+B1D˚=≈û‡ªªŸÏ$ ÇvJ:±mDÙ˛Ö—8SÃcΩh€HYfïS$Æ ÌA´{ø>YÖ€‡EJ<+/ÆäpLà_
+üˆˇ˝˚∆ÁµH‰Ë&é®p/»a&∞»”§Ô;◊PMLRﬂ\⁄ÅvçéÙÿ0"Ÿ
+endstream
+endobj
+
+49 0 obj
+<</A<</S/URI/URI(https://github.com/lisamayabi/cyclistic-membership-analysis_2025)>>/Rect[363 87 487.75 103]/BS<</W 0>>/Subtype/Link/NM(fitz-L1)>>
+endobj
+
 xref
-0 45
+0 50
 0000000000 65535 f 
 0000000016 00000 n 
 0000000065 00000 n 
@@ -296,35 +325,40 @@ xref
 0000002280 00000 n 
 0000002477 00000 n 
 0000002699 00000 n 
-0000002899 00000 n 
-0000003061 00000 n 
-0000003130 00000 n 
-0000003226 00000 n 
-0000003334 00000 n 
-0000003439 00000 n 
-0000003543 00000 n 
-0000003659 00000 n 
-0000003767 00000 n 
-0000003870 00000 n 
-0000003969 00000 n 
-0000004068 00000 n 
-0000005920 00000 n 
-0000007934 00000 n 
-0000009803 00000 n 
-0000011809 00000 n 
-0000013852 00000 n 
-0000015993 00000 n 
-0000018326 00000 n 
-0000029154 00000 n 
-0000029334 00000 n 
-0000031102 00000 n 
-0000031192 00000 n 
-0000031445 00000 n 
-0000031701 00000 n 
-0000031959 00000 n 
+0000002939 00000 n 
+0000003101 00000 n 
+0000003170 00000 n 
+0000003266 00000 n 
+0000003374 00000 n 
+0000003479 00000 n 
+0000003583 00000 n 
+0000003699 00000 n 
+0000003807 00000 n 
+0000003910 00000 n 
+0000004009 00000 n 
+0000004108 00000 n 
+0000005960 00000 n 
+0000007974 00000 n 
+0000009843 00000 n 
+0000011849 00000 n 
+0000013892 00000 n 
+0000016033 00000 n 
+0000018366 00000 n 
+0000029194 00000 n 
+0000029374 00000 n 
+0000031142 00000 n 
+0000031232 00000 n 
+0000031485 00000 n 
+0000031741 00000 n 
+0000031999 00000 n 
+0000032248 00000 n 
+0000032343 00000 n 
+0000032527 00000 n 
+0000032705 00000 n 
+0000032896 00000 n 
 
 trailer
-<</Size 45/Root 19 0 R/ID[<4807D19878E05B344319A3732A0D13ED><F9EF0DD80B119C65A5C3AB62A65B7DFD>]>>
+<</Size 50/Root 19 0 R/ID[<4807D19878E05B344319A3732A0D13ED><402A2C0BC2FCABC8CC5EAAF53DA66CC0>]>>
 startxref
-32208
+33060
 %%EOF
